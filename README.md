@@ -28,7 +28,7 @@ El funcionamiento contempla los siguientes elementos:
 ## Modelo
 |Dato|Respuesta|
 |---|---|
-|Identificador|[AvitoTech/DINO-v2-small-for-animal-identification](https://www.google.com/url?q=https%3A%2F%2Fhuggingface.co%2FAvitoTech%2FSigLIP2-Base-for-animal-identification)|
+|Identificador|[AvitoTech/DINO-v2-small-for-animal-identification](https://huggingface.co/AvitoTech/DINO-v2-small-for-animal-identification)|
 |Tarea (pipeline tag)|`image-feature-extraction (Extracción de Embeddings para Re identificación)`|
 |Número de parámetros| 22,000,000|
 |Licencia|Apache 2.0 |
