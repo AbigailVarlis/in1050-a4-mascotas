@@ -19,11 +19,11 @@ def obtener_embedding(imagen):
 
 
 def interpretar_semejanza(porcentaje):
-    if porcentaje > 90:
-        return "Alta semejanza: probablemente sea el mismo animal."
-    if porcentaje > 80:
-        return "Semejanza intermedia: podría ser el mismo animal o una pose/iluminación distinta."
-    return "Baja semejanza: probablemente sea otro animal."
+    if porcentaje >= 80:
+        return "Puede ser el mismo animal"
+    if porcentaje >= 50:
+        return "existe similutud pero te recomendamos comprobar con otra foto"
+    return "Muy poca similitud, no creemos que sea el mismo"
 
 
 def comparar_imagenes(imagen_1, imagen_2):
@@ -51,4 +51,4 @@ demo = gr.Interface(
 )
 
 if __name__ == "__main__":
-    demo.launch()
+    demo.launch() 
