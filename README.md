@@ -1,4 +1,4 @@
-<img width="900" height="1600" alt="image" src="https://github.com/user-attachments/assets/f5d1f285-c756-4d6c-881e-230eaa7f5ff8" />### **Proyecto integrador · Fase 2 · Herramientas de procesamiento para IA · IN1050-A4-mascotas**
+**Proyecto integrador · Fase 2 · Herramientas de procesamiento para IA · IN1050-A4-mascotas**
 
 # Patitas ID
 
