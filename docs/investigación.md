@@ -7,7 +7,7 @@ El extravío y la identificación imprecisa de perros y gatos constituye un desa
 
 Actualmente, la identificación visual manual por parte de tutores o personal de albergues depende de apreciaciones subjetivas. Es vital aclarar que las características de una mascota pueden ser difíciles de describir con palabras. La falta de herramientas automatizadas para comparar visualmente a un animal extraviado contra bases de datos fotográficas de animales encontrados (o catálogos de razas de referencia) dificulta el rastreo y limita la efectividad de las búsquedas.
 
-### **A quién afecta**
+### **¿A quién afecta?**
 
 1. **Tutores de mascotas y familias:** Quienes enfrentan incertidumbre tras la desaparición de sus animales de compañía y buscan cotejar reportes visuales de animales encontrados.
 2. **Albergues y asociaciones protectoras:** Organizaciones con recursos operativos limitados que reciben diariamente animales sin identificación. Requieren cruzar fotos de los ingresos con catálogos de mascotas reportadas como perdidas o catálogos de razas para  registro.
@@ -21,7 +21,7 @@ El impacto del extravío y la falta de identificación de mascotas alcanza propo
 
 ![Gráfica estadística de la problemática de mascotas](img/Evidencia_estadistica.png)
 
-## 2. Cómo se resuelve hoy
+## 2. ¿Cómo se resuelve hoy?
 Para hacer frente a la identificación de animales de compañía, se emplean tradicionalmente diversos métodos, pero la mayoría presenta barreras operativas para la comparación visual ágil.
 
 | Solución / Alternativa | Lo que ofrece| Limitaciones principales |
