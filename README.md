@@ -85,7 +85,7 @@ $$
 - [ ] Mejorar en aspectos de la terminal y GitHub
 
 ## Spaces
-[link](https://huggingface.co/spaces/Abivrls/in1050-a4-mascotas)
+[Link al espacio](https://huggingface.co/spaces/Abivrls/in1050-a4-mascotas)
 
 
 ## Referencias
