@@ -1,4 +1,4 @@
-### **Proyecto integrador · Fase 2 · Herramientas de procesamiento para IA · IN1050-A4-mascotas**
+<img width="900" height="1600" alt="image" src="https://github.com/user-attachments/assets/f5d1f285-c756-4d6c-881e-230eaa7f5ff8" />### **Proyecto integrador · Fase 2 · Herramientas de procesamiento para IA · IN1050-A4-mascotas**
 
 # Patitas ID
 
@@ -83,6 +83,10 @@ $$
 - [ ] Seguir haciendo pruebas ,ahora con un caso real para probar la certania de nuestro modelo
 - [ ] Aprender nuevas herramientas y aplicarlas (interfaz,mas sobre hit gub, etc)
 - [ ] Mejorar en aspectos de la terminal y GitHub
+
+## Spaces
+[link](https://huggingface.co/spaces/Abivrls/in1050-a4-mascotas)
+
 
 ## Referencias
 1. [AvitoTech. (2024). DINO-v2-small-for-animal-identification Model Card. Hugging Face Repository.](https://huggingface.co/AvitoTech/DINO-v2-small-for-animal-identification)
